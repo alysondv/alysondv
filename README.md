@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Alyson 👋
 
-<!--
-**alysondv/alysondv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer and Computer Engineer from UNIFEI, currently working at PagBank.
 
-Here are some ideas to get you started:
+I have experience with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java 17 and Spring Boot
+- REST APIs and backend integrations
+- Redis and SQL
+- Observability with Splunk, Grafana and New Relic
+- Production automation and internal platform tooling
+- Docker and Kubernetes-based environments
+
+Currently studying cloud architecture and preparing for the AWS Solutions Architect Associate certification.
